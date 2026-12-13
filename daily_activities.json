@@ -21,6 +21,6 @@
         "date": "2026-12-03",
         "time": "04:20:00",
         "category": "Work",
-        "completed": false
+        "completed": true
     }
 ]
