@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "activity": "Study Python",
+        "date": "2026-11-12",
+        "time": "10:00",
+        "category": "Study",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "activity": "Go shopping",
+        "date": "2026-11-12",
+        "time": "14:00",
+        "category": "Personal",
+        "completed": false
+    },
+    {
+        "id": 3,
+        "activity": "Go to work",
+        "date": "2026-12-03",
+        "time": "04:20:00",
+        "category": "Work",
+        "completed": false
+    }
+]
