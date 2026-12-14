@@ -43,6 +43,7 @@ Activity information is stored in daily_activities.json. Both application pages 
 
 ## AI Use
 ChatGPT was used to help understand Streamlit concepts and develop parts of the application. It also helped with implementing the two-column layout containing the **Mark Completed** and **Delete** buttons.
+I also used ChatGPT to help write a for loop that iterates through the activities loaded from the JSON file. AI helped me understand how to access each activity's details using dictionary keys and display the activity name, date, time, and category on the Streamlit homepage using st.write().
 
 ## Author
 Kavishka Karunapala
