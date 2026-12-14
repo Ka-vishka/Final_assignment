@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 
 st.title("Activity Summary")
 
+# Reading the jason file
 with open("daily_activities.json","r",encoding="utf-8") as file:
     activities = json.load(file)
 

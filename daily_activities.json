@@ -1,13 +1,5 @@
 [
     {
-        "id": 1,
-        "activity": "Study Python",
-        "date": "2026-11-12",
-        "time": "10:00",
-        "category": "Study",
-        "completed": false
-    },
-    {
         "id": 2,
         "activity": "Go shopping",
         "date": "2026-11-12",
@@ -22,5 +14,13 @@
         "time": "04:20:00",
         "category": "Work",
         "completed": true
+    },
+    {
+        "id": 4,
+        "activity": "Have breakfast",
+        "date": "2026-12-07",
+        "time": "08:00:00",
+        "category": "Personal",
+        "completed": false
     }
 ]

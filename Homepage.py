@@ -13,12 +13,11 @@ def save_activities(activities):
     with open("daily_activities.json", "w") as file:
         json.dump(activities, file, indent=4)
 
+# Displaying the main heading and the smaller heading of the app
 st.title("Daily Activity Planner")
-
 st.subheader("Add New Activity")
 
-# INPUTS
-
+# Allowing the user to enter new activities
 activity_name = st.text_input("Activity Name")
 activity_date = st.date_input("Date")
 activity_time = st.time_input("Time")
@@ -59,12 +58,13 @@ else:
         st.write("Time:",activity["time"])
         st.write("Category:",activity["category"])
 
+        # Checking activity completion status
         if activity["completed"]:
             st.success("Completed")
         else:
             st.warning("Pending")
 
-
+        # Creating 2 columns
         col1, col2 = st.columns(2)
 
         with col1:
