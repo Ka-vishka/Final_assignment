@@ -35,21 +35,11 @@ DailyActivityPlanner/
 2. Open the project folder in PyCharm.
 3. Create and activate a virtual environment.
 4. Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
 5. Run the application:
-
-```bash
-python -m streamlit run homepage.py
-```
-
 6. Open the displayed local URL in your browser.
 
 ## Data Storage
-Activity information is stored in `daily_activities.json`. Both application pages use this file to access the same activity data.
+Activity information is stored in daily_activities.json. Both application pages use this file to access the same activity data.
 
 ## AI Use
 ChatGPT was used to help understand Streamlit concepts and develop parts of the application. It also helped with implementing the two-column layout containing the **Mark Completed** and **Delete** buttons.
